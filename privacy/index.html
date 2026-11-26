@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upango playtest privacy policy</title>
+<style>
+  :root { color-scheme: light dark; --ink:#1d1b2e; --dim:#57546b; --accent:#6b3fd4; --bg:#fbf8f2; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#f3efe6; --dim:#b9b4c9; --accent:#c9a7ff; --bg:#12101c; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 28px; line-height:1.2; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 28px 0 6px; }
+  p, li { color: var(--ink); }
+  .meta { color: var(--dim); margin: 0 0 20px; }
+  a { color: var(--accent); }
+  ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Upango playtest privacy policy</h1>
+<p class="meta">Effective November 25, 2026</p>
+
+<p>This policy covers the private Upango playtests: the Upango iPhone test app (TestFlight) and the Upango browser playtest on itch.io. They are run by Jamison Sherretts, a sole proprietor in New York, USA, doing business as Upango ("the developer"). Contact: <a href="mailto:support@upango.app">support@upango.app</a>.</p>
+<p>The playtests are only for people 18 or older.</p>
+
+<h2>The short version</h2>
+<ul>
+<li>The camera follows your movement on your own device. Video and images are never recorded, saved or sent.</li>
+<li>The iPhone test app sends the developer nothing.</li>
+<li>The browser playtest sends the developer something only if you tick an optional box: performance reports, movement recordings, or both.</li>
+<li>Nothing is sold, used for ads or shared with sponsors.</li>
+</ul>
+
+<h2>1. The camera and body tracking (both playtests)</h2>
+<p>The game uses your camera to follow your body's movement. Tracking runs on the device that holds the camera. Video and images never leave that device and are never saved. The game does not use your microphone.</p>
+
+<h2>2. Using your phone as the camera (both playtests)</h2>
+<p>When you pair your phone with your computer:</p>
+<ul>
+<li>a free public pairing service (PeerJS) introduces the two devices and sees each device's internet address and a random pairing ID</li>
+<li>a Google connection server (STUN) sees each device's internet address</li>
+<li>after that, only movement numbers (joint positions, rep counts and game controls) travel between your own two devices, encrypted, either directly or through PeerJS's relay when your network requires it</li>
+</ul>
+<p>The developer does not receive this traffic. Your computer remembers your phone with a random ID kept only in that browser and on the phone.</p>
+
+<h2>3. The iPhone test app</h2>
+<p>The app contains no analytics, advertising, crash-reporting or recording code. Apart from pairing (section 2), it sends nothing. It keeps only the version and date of the test agreement you accepted, on your phone. Apple runs TestFlight under its own privacy policy and gives the developer the information Apple shares about testers, such as the email address you were invited with and crash reports if you choose to send them.</p>
+
+<h2>4. The browser playtest (itch.io)</h2>
+<p>itch.io hosts the page under its own privacy policy. The game stores your settings and session codes in your browser. Two features are optional, off unless you tick their boxes, and can be turned off at any time from Safety on the menu:</p>
+<ul>
+<li><strong>Performance reports:</strong> after each game, a report not linked to your name goes to a Google Form. It covers your device and browser type, screen size, loading time, tracking speed, errors, which games and exercises you played, and how each rep measured. It never includes video, images, your name or your body's position over time. Google also receives your device's internet address.</li>
+<li><strong>Movement recordings:</strong> a recording of each game goes through Google Apps Script to a private Google Drive folder. It contains your body's joint positions over time, with no face points except the nose and no finger points (builds before 0.2.8 also included finger points), plus timestamps, the game and moves played with results, your session code, device type and tracking details. It never includes video, images, audio or your name. Recordings are used only to develop and improve Upango's movement tracking, including tuning or training models, and are never used to identify you. The developer may keep copies on their own computer and backup drive.</li>
+<li>Reports and recordings from the same visit carry the same session code, so they can be matched up.</li>
+</ul>
+
+<h2>5. How long data is kept</h2>
+<p>Recordings and performance reports are deleted 2 years after they are collected. Tracking settings or models already improved using a recording may be kept after the recording is deleted.</p>
+
+<h2>6. Your choices and rights</h2>
+<p>Email <a href="mailto:support@upango.app">support@upango.app</a> with your session code to ask for a copy of your recordings or reports, or to have them deleted. They are deleted within 30 days of a request. If you've lost your code, say roughly when you played and on what device. Depending on where you live, you may have more rights, and the developer will honor them.</p>
+
+<h2>7. Sharing</h2>
+<p>The developer does not sell or rent data and does not share it for advertising. Data is stored with Google (Forms and Drive) as described above, and may be disclosed if the law requires it.</p>
+
+<h2>8. Children</h2>
+<p>The playtests are not for anyone under 18. If you believe a child has sent data, email <a href="mailto:support@upango.app">support@upango.app</a> and it will be deleted.</p>
+
+<h2>9. Security</h2>
+<p>Data in transit is encrypted. The recordings folder is private to the developer's account.</p>
+
+<h2>10. Changes</h2>
+<p>If this policy changes, the date above changes. If what the game collects changes, you'll be asked to agree again before playing.</p>
+</main>
+</body>
+</html>
